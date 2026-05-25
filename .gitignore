@@ -1,0 +1,16 @@
+# Runtime folders. These may contain private ChatGPT export data.
+outputs/
+uploads/
+work/
+
+# Local test files and logs.
+*.zip
+*.log
+test-*
+
+# OS/editor noise.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
